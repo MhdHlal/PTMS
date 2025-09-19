@@ -1,0 +1,1 @@
+This project is a public transportation management system in Syria that connects the Ministry of Transport, transportation companies, and passengers, aiming to solve the transportation crisis in Syria.
